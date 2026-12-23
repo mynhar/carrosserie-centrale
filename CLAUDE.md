@@ -92,7 +92,7 @@ Sección `window.I18N`, antes del script de CX. Idiomas: `fr` (origen), `en` y `
 - **Traducción automática:** al cargar, `I18N.dom()` traduce el HTML estático (texto y atributos `title`, `placeholder` y `aria-label`). `UI.modal` y `BO.drawer` pasan su contenido por `d()`. `fillText`, `strokeText` y `measureText` del canvas están parcheados para pasar por `d()`, de modo que los rótulos 3D y los carteles del mapa se traducen solos.
 - **Fechas y números:** `fmtDate`, `fmtD`, `BO.pct` y `BO.num` usan `I18N.locale` (`fr-CH`, `en-GB` o `es-ES`). Los importes CHF usan siempre `de-CH`.
 - **Para añadir un texto:** escríbelo en francés con `I18N.t('…')` y añade la entrada a `DICT` con inglés y español. Las etiquetas cortas (pastillas, pestañas, la línea de seguimiento) deben seguir siendo cortas en los tres idiomas.
-- `.backup/index.fr-original.html` es el original solo en francés, y `.backup/i18n-tools/` contiene los scripts de la migración, que solo se ejecutó una vez. **No vuelvas a generar `index.html` con ellos**: perderías la adaptación móvil y los arreglos posteriores. La fuente es `index.html`.
+- El original solo en francés es el `index.html` del primer commit (`git show bd5091d:index.html`), y `.backup/i18n-tools/` contiene los scripts de la migración, que solo se ejecutó una vez. **No vuelvas a generar `index.html` con ellos**: perderías la adaptación móvil y los arreglos posteriores. La fuente es `index.html`.
 
 ## Adaptación a tableta y móvil
 
