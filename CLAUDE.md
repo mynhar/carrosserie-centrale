@@ -25,7 +25,7 @@ El proyecto no tiene compilación, gestor de paquetes, linter ni tests. Toda la 
 El archivo contiene estos bloques, en orden de carga:
 
 1. **CSS**, en cinco bloques `<style>`: variables comunes y barra superior, la estructura de la aplicación, estilos limitados a `#view-map`, estilos limitados a `.bo` y, al final, la adaptación a tableta y móvil (solo media queries). Las reglas de cada vista llevan su prefijo (`#view-map …` o `.bo …`) para que una vista nunca afecte a la otra. Mantén ese aislamiento.
-   - Ojo con los nombres de clase genéricos: `.mdl` es el modal de `UI.modal` y también el nombre del modelo en las tarjetas del kanban (`.bo .orc .mdl`). Para el modal usa `.mdl-bg > .mdl`.
+   - Ojo con los nombres de clase genéricos: `.mdl` es el modal de `UI.modal` y también el nombre del modelo en las tarjetas del kanban (`.bo .orc .mdl`). Para el modal usa `.mdl-bg > .mdl`; la regla `.bo .orc .mdl` anula los estilos del modal (fondo, sombra, borde redondeado y animación).
 2. **`window.I18N`**: traducción de la interfaz. Va antes que CX porque todo lo demás lo usa; ver [Internacionalización](#internacionalización-i18n).
 3. **`window.CX`**: la capa de datos compartida y la única fuente de verdad.
    - El estado `CX.S` se guarda en `localStorage` con la clave `cc-demo-v2`.
