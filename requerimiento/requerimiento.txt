@@ -11,5 +11,4 @@ Propósito y objetivos: el objetivo principal es saber en todo momento qué veh�
 El personal del taller, entrarán desde el teléfono.
 Revisar el diseño y ajustarlo para que se vea bien en un celular o tablet. Sin romper el diseño original. Debe serguir viendose bien en una pantalla de computadora, o portatil.
 Piensa en móvil primero. revisa que el visor 3D funcione bien ahí.
-
-
+La aplicación la usa el personal del taller, a menudo desde el teléfono.

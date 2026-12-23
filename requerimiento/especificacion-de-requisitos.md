@@ -3,7 +3,7 @@
 
 | | |
 |---|---|
-| **Versión del documento** | 1.1 |
+| **Versión del documento** | 1.2 |
 | **Fecha** | 23 de diciembre de 2026 |
 | **Producto descrito** | Aplicación de demostración, versión del commit `48cc2b2` |
 | **Fuentes** | [`requerimiento.txt`](requerimiento.txt), el código de [`index.html`](../index.html) y el [README](../README.md) |
@@ -14,6 +14,7 @@
 |---|---|---|
 | 1.0 | 23/12/2026 | Versión inicial. |
 | 1.1 | 23/12/2026 | Se aplica la revisión del requerimiento original: se cierran las cuestiones C-02 (quién usa la aplicación desde el teléfono) y C-03 (tipo de taller), se retira el requisito propuesto RP-19 (portal de cliente) y se actualiza la trazabilidad. |
+| 1.2 | 23/12/2026 | Se ajusta a la última revisión del requerimiento, que quita la frase «Muchos clientes entrarán desde el teléfono» y añade «La aplicación la usa el personal del taller, a menudo desde el teléfono». |
 
 ---
 
@@ -647,7 +648,7 @@ Estas cuestiones deben resolverse con el cliente antes de planificar la siguient
 
 | ID | Cuestión | Resolución |
 |---|---|---|
-| C-02 | El requerimiento decía que «muchos clientes entrarán desde el teléfono». ¿Se refería a los propietarios de los vehículos o al personal del taller? | **Al personal del taller.** El requerimiento revisado dice: «El personal del taller, entrarán desde el teléfono». No hace falta un portal para los propietarios de los vehículos, así que se retira el requisito propuesto RP-19. La frase «Muchos clientes entrarán desde el teléfono», que sigue en el requerimiento, se entiende referida al mismo personal. |
+| C-02 | El requerimiento decía que «muchos clientes entrarán desde el teléfono». ¿Se refería a los propietarios de los vehículos o al personal del taller? | **Al personal del taller.** El requerimiento revisado dice: «El personal del taller, entrarán desde el teléfono». No hace falta un portal para los propietarios de los vehículos, así que se retira el requisito propuesto RP-19. Además, quita la frase «Muchos clientes entrarán desde el teléfono» y añade: «La aplicación la usa el personal del taller, a menudo desde el teléfono». |
 | C-03 | El requerimiento mencionaba un «taller mecánico» y una «empresa fabricante de carrocerías». ¿Cuál es el tipo de taller? | **Un taller de reparación de chapa y pintura.** El requerimiento revisado ya no menciona el taller mecánico. La línea sobre la «empresa fabricante de carrocerías» explica el significado del nombre comercial; la línea siguiente confirma que se trata de un taller de chapa y pintura. |
 
 ---
@@ -666,4 +667,4 @@ Estas cuestiones deben resolverse con el cliente antes de planificar la siguient
 | «Sin romper el diseño original. Debe seguir viéndose bien en una pantalla de computadora» | RNF-03. |
 | «Piensa en móvil primero» | RNF-01. |
 | «Revisa que el visor 3D funcione bien ahí» | RF-MAP-09, RF-MAP-10, RNF-07, RNF-13. |
-| «Muchos clientes entrarán desde el teléfono» | Se refiere al personal del taller (C-02); RNF-01. |
+| «La aplicación la usa el personal del taller, a menudo desde el teléfono» | Usuarios del sistema (2.4); objetivo OBJ-6; RNF-01; cuestión resuelta C-02. |
