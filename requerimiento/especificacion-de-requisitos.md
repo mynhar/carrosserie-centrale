@@ -3,10 +3,17 @@
 
 | | |
 |---|---|
-| **Versión del documento** | 1.0 |
+| **Versión del documento** | 1.1 |
 | **Fecha** | 23 de diciembre de 2026 |
 | **Producto descrito** | Aplicación de demostración, versión del commit `48cc2b2` |
 | **Fuentes** | [`requerimiento.txt`](requerimiento.txt), el código de [`index.html`](../index.html) y el [README](../README.md) |
+
+### Historial de cambios
+
+| Versión | Fecha | Cambios |
+|---|---|---|
+| 1.0 | 23/12/2026 | Versión inicial. |
+| 1.1 | 23/12/2026 | Se aplica la revisión del requerimiento original: se cierran las cuestiones C-02 (quién usa la aplicación desde el teléfono) y C-03 (tipo de taller), se retira el requisito propuesto RP-19 (portal de cliente) y se actualiza la trazabilidad. |
 
 ---
 
@@ -41,7 +48,7 @@ Los requisitos de las secciones 3 a 8 describen la aplicación **tal como funcio
 
 ### 1.2 Alcance del producto
 
-Carrosserie Centrale es una aplicación web para gestionar un **taller de chapa y pintura** (reparación de carrocerías tras un golpe, granizo u otro daño). El taller de referencia es Carrosserie Centrale SA, en Lausana (Suiza).
+Carrosserie Centrale es una aplicación web para gestionar un **taller de chapa y pintura** (reparación de carrocerías tras un golpe, granizo u otro daño). El taller de referencia es Carrosserie Centrale SA, en Lausana (Suiza). Quedan fuera del alcance la mecánica general y la fabricación de carrocerías.
 
 La aplicación cubre todo el recorrido de un vehículo por el taller, desde la cita hasta el cobro de la factura:
 
@@ -122,7 +129,7 @@ Los problemas típicos de este tipo de taller son:
 | OBJ-3 | Detectar a tiempo los bloqueos y retrasos (piezas, aprobaciones, plazos, cobros) mediante alertas. |
 | OBJ-4 | Aprovechar mejor los puestos, la cabina y las horas del personal. |
 | OBJ-5 | Cumplir las convenciones suizas de facturación (CHF, IVA, redondeo, QR-factura). |
-| OBJ-6 | Poder consultarse desde el ordenador, la tableta o el teléfono. |
+| OBJ-6 | Que el personal del taller pueda usarla desde el ordenador, la tableta o el teléfono. |
 
 ### 2.3 Perspectiva del producto
 
@@ -159,6 +166,8 @@ Cualquier cambio en una vista se refleja al instante en la otra. Por ejemplo, si
 | Aseguradora y perito | Valoran el daño y aprueban el presupuesto. | No usan el sistema. Reciben presupuestos y facturas. |
 | Proveedor | Suministra las piezas. | No usa el sistema. Recibe pedidos. |
 
+> **Usuarios del sistema:** la aplicación la usa **solo el personal del taller**, a menudo desde el teléfono. Los clientes, las aseguradoras y los proveedores no acceden a ella.
+>
 > **Nota:** en la versión actual **no hay usuarios con inicio de sesión**. Los roles anteriores existen como **personal del taller** que se puede asignar a una OR o a un fichaje, pero cualquiera que abra la aplicación puede ver y modificar todo (sección 9).
 
 ### 2.5 Entorno de operación
@@ -530,7 +539,7 @@ Cada OR recorre estas etapas en orden. Cada etapa corresponde a una de las seis 
 
 | ID | Requisito |
 |---|---|
-| RNF-01 | La aplicación debe diseñarse **pensando primero en el teléfono**, porque muchos usuarios entrarán desde él. |
+| RNF-01 | La aplicación debe diseñarse **pensando primero en el teléfono**, porque el personal del taller entrará a menudo desde él. |
 | RNF-02 | La aplicación debe adaptarse a estos anchos de pantalla: escritorio (más de 1180 px), portátil pequeño o tableta horizontal (hasta 1180 px), tableta vertical (hasta 900 px), teléfono (hasta 640 px) y teléfonos pequeños (hasta 380 px y 360 px). También al teléfono en horizontal. |
 | RNF-03 | En escritorio, el diseño debe mantenerse igual que el original. |
 | RNF-04 | En tableta vertical y teléfono, el menú del back-office debe abrirse como un cajón lateral y la búsqueda debe desplegarse con un botón. |
@@ -620,7 +629,6 @@ Estos requisitos **no están implementados**. Son los necesarios para usar la ap
 | RP-16 | La distribución del taller (puestos, cabinas, zonas) debe poder configurarse sin programar. | Deseable |
 | RP-17 | Las librerías y fuentes deben servirse desde el propio servidor, sin depender de un CDN externo. | Deseable |
 | RP-18 | La interfaz debe estar disponible también en alemán e italiano, los otros idiomas oficiales de Suiza. | Deseable |
-| RP-19 | Los clientes deben poder consultar el estado de su reparación desde su teléfono, con un enlace propio y sin ver datos de otros clientes. | Deseable (según la cuestión C-02) |
 
 ---
 
@@ -631,11 +639,16 @@ Estas cuestiones deben resolverse con el cliente antes de planificar la siguient
 | ID | Cuestión | Por qué importa |
 |---|---|---|
 | C-01 | ¿La aplicación seguirá siendo una demostración comercial o se convertirá en un producto que use un taller real? | Determina si hay que abordar la sección 10. |
-| C-02 | El requerimiento dice que «muchos clientes entrarán desde el teléfono». ¿Se refiere a los **clientes del taller** (propietarios de los vehículos) o a los **clientes del software** (el personal de los talleres que lo usen)? | Si son los propietarios de los vehículos, hace falta un portal de cliente con acceso restringido (RP-19), que hoy no existe. |
-| C-03 | El requerimiento menciona un «taller mecánico» y una «empresa fabricante de carrocerías». La aplicación implementa un **taller de reparación de chapa y pintura**, no un fabricante ni un taller de mecánica general. ¿Es correcto ese alcance? | Un fabricante o un taller de mecánica general necesitarían procesos distintos. |
 | C-04 | ¿El producto es para un solo taller o para varios? | Varios talleres exigen separar los datos por taller y hacer configurable la distribución del taller (RP-16). |
 | C-05 | ¿Qué módulos son prioritarios para una primera versión en producción? | El alcance actual (14 módulos) es amplio; conviene empezar por el núcleo (OR, recepción, presupuestos, facturación). |
 | C-06 | ¿Con qué aseguradoras, proveedores y programa de contabilidad trabaja el taller? | Define las integraciones RP-11 a RP-13. |
+
+### Cuestiones resueltas
+
+| ID | Cuestión | Resolución |
+|---|---|---|
+| C-02 | El requerimiento decía que «muchos clientes entrarán desde el teléfono». ¿Se refería a los propietarios de los vehículos o al personal del taller? | **Al personal del taller.** El requerimiento revisado dice: «El personal del taller, entrarán desde el teléfono». No hace falta un portal para los propietarios de los vehículos, así que se retira el requisito propuesto RP-19. La frase «Muchos clientes entrarán desde el teléfono», que sigue en el requerimiento, se entiende referida al mismo personal. |
+| C-03 | El requerimiento mencionaba un «taller mecánico» y una «empresa fabricante de carrocerías». ¿Cuál es el tipo de taller? | **Un taller de reparación de chapa y pintura.** El requerimiento revisado ya no menciona el taller mecánico. La línea sobre la «empresa fabricante de carrocerías» explica el significado del nombre comercial; la línea siguiente confirma que se trata de un taller de chapa y pintura. |
 
 ---
 
@@ -645,9 +658,12 @@ Estas cuestiones deben resolverse con el cliente antes de planificar la siguient
 |---|---|
 | «Aplicación web, software para administrar» un taller | Toda la aplicación; back-office (sección 4.3 a 4.16). |
 | «Taller de enderezado y pintura de vehículos» | Proceso de 14 etapas (sección 3); presupuestos con chapa y pintura (4.9); módulo de pintura (4.7). |
+| «Empresa fabricante de carrocerías…», «Carrosserie Centrale = Carrocería Central», «Es un taller de chapa y pintura» | Alcance (1.2); cuestión resuelta C-03. |
 | «Lleva el control de los carros que entran, y en qué parte del proceso están» | Objetivo OBJ-1; mapa 3D (4.2); tablero de OR (4.5); recepción (4.4). |
+| «El objetivo principal es saber en todo momento qué vehículos hay en el taller y en qué etapa están» | Objetivo OBJ-1; proceso de 14 etapas (sección 3); mapa 3D (4.2); tablero de OR (4.5). |
+| «El personal del taller, entrarán desde el teléfono» | Usuarios del sistema (2.4); objetivo OBJ-6; RNF-01 a RNF-07; cuestión resuelta C-02. |
 | «Revisar el diseño y ajustarlo para que se vea bien en un celular o tablet» | RNF-01 a RNF-07. |
 | «Sin romper el diseño original. Debe seguir viéndose bien en una pantalla de computadora» | RNF-03. |
 | «Piensa en móvil primero» | RNF-01. |
 | «Revisa que el visor 3D funcione bien ahí» | RF-MAP-09, RF-MAP-10, RNF-07, RNF-13. |
-| «Muchos clientes entrarán desde el teléfono» | Cubierto para el personal del taller (RNF-01). Pendiente de aclarar para los propietarios de los vehículos (C-02). |
+| «Muchos clientes entrarán desde el teléfono» | Se refiere al personal del taller (C-02); RNF-01. |
