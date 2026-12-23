@@ -13,7 +13,7 @@ La interfaz está disponible en francés (idioma de origen), inglés y español;
 
 ## Ejecución
 
-El proyecto no tiene compilación, gestor de paquetes, linter ni tests. Toda la aplicación es un único archivo, `index.html`, de unos 880 KB y 6.800 líneas, muchas de ellas muy largas. Para ejecutarla, abre el archivo en un navegador o sirve la carpeta con un servidor estático (por ejemplo `python3 -m http.server`). Necesita conexión a internet: three.js 0.165 se carga desde jsDelivr mediante un `importmap` y la fuente Inter desde Google Fonts.
+El proyecto no tiene compilación, gestor de paquetes, linter ni tests. Toda la aplicación es un único archivo, `index.html`, de unos 880 KB y 6.800 líneas, muchas de ellas muy largas. El favicon va dentro, como SVG en una URI `data:`. Aparte solo está `apple-touch-icon.png` (180×180), el icono que se usa al añadir la app a la pantalla de inicio del teléfono. Para ejecutarla, abre el archivo en un navegador o sirve la carpeta con un servidor estático (por ejemplo `python3 -m http.server`). Necesita conexión a internet: three.js 0.165 se carga desde jsDelivr mediante un `importmap` y la fuente Inter desde Google Fonts.
 
 ## Cómo trabajar en `index.html`
 
