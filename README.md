@@ -76,7 +76,12 @@ Después abre http://localhost:8000 en el navegador. Hace falta conexión a inte
 | `apple-touch-icon.png` | Icono para la pantalla de inicio del teléfono. |
 | `capturas/` | Capturas de pantalla de este README. |
 | `CLAUDE.md` | Notas técnicas sobre la arquitectura y cómo modificar el código. |
+| `LICENSE` | Licencia MIT. |
 | `requerimiento.txt` | Requisitos del proyecto. |
 | `.backup/i18n-tools/` | Scripts que se usaron una vez para añadir las traducciones. |
 
 Si vas a modificar el código, empieza por [CLAUDE.md](CLAUDE.md): explica cómo está organizado `index.html`, cómo fluyen los datos y cómo añadir textos traducidos.
+
+## Licencia
+
+Publicado bajo la [licencia MIT](LICENSE): puedes usar, copiar, modificar y distribuir el código libremente, incluso con fines comerciales, siempre que conserves el aviso de copyright y la licencia.
