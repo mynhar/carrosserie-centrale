@@ -4,7 +4,7 @@ Este archivo orienta a Claude Code (claude.ai/code) cuando trabaja con el códig
 
 ## Qué es
 
-Una aplicación de demostración para **Carrosserie Centrale SA**, un taller de chapa y pintura suizo (Lausana); ver `requerimiento.txt`. Tiene dos vistas que comparten un mismo almacén de datos:
+Una aplicación de demostración para **Carrosserie Centrale SA**, un taller de chapa y pintura suizo (Lausana); ver `requerimiento/requerimiento.txt` y la especificación de requisitos en `requerimiento/especificacion-de-requisitos.md`. Tiene dos vistas que comparten un mismo almacén de datos:
 
 - **Atelier live**: un mapa 3D del taller hecho con three.js, con vehículos, personal, puestos, cabina de pintura y estanterías de stock.
 - **Back-office**: un ERP de taller de carrocería con órdenes de reparación, presupuestos, siniestros con aseguradoras, planificación, CRM, piezas, pintura, vehículos de sustitución, facturación, fichaje de horas, calidad y parámetros.

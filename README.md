@@ -77,7 +77,7 @@ Después abre http://localhost:8000 en el navegador. Hace falta conexión a inte
 | `capturas/` | Capturas de pantalla de este README. |
 | `CLAUDE.md` | Notas técnicas sobre la arquitectura y cómo modificar el código. |
 | `LICENSE` | Licencia MIT. |
-| `requerimiento.txt` | Requisitos del proyecto. |
+| `requerimiento/` | Requisitos del proyecto: el requerimiento original (`requerimiento.txt`) y la [especificación de requisitos](requerimiento/especificacion-de-requisitos.md). |
 | `.backup/i18n-tools/` | Scripts que se usaron una vez para añadir las traducciones. |
 
 Si vas a modificar el código, empieza por [CLAUDE.md](CLAUDE.md): explica cómo está organizado `index.html`, cómo fluyen los datos y cómo añadir textos traducidos.
