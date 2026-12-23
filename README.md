@@ -6,6 +6,8 @@ Aplicación web de demostración para un taller de chapa y pintura en Lausana (S
 
 Funciona en computadora, tableta y teléfono, en francés, inglés y español.
 
+![Vista «Taller en vivo»: mapa 3D del taller con la ficha de un vehículo seleccionado](capturas/taller-en-vivo.png)
+
 ## Qué incluye
 
 La aplicación tiene dos vistas, que trabajan sobre los mismos datos:
@@ -20,6 +22,24 @@ La aplicación tiene dos vistas, que trabajan sobre los mismos datos:
   - **Sistema:** parámetros, exportación e importación de datos.
 
 Sigue las convenciones suizas: importes en CHF, IVA del 8,1 %, redondeo a 5 céntimos, QR-factura y matrículas suizas.
+
+## Capturas
+
+**Panel del back-office:** indicadores, flujo del taller por etapa, tareas del día y agenda.
+
+![Panel del back-office](capturas/panel.png)
+
+**Órdenes de reparación:** cada tarjeta es un vehículo. Al arrastrarla a otra etapa, el coche también se mueve en el mapa 3D.
+
+![Tablero de órdenes de reparación](capturas/ordenes-de-reparacion.png)
+
+**En el teléfono:** el mapa 3D con la ficha del vehículo y el panel del back-office.
+
+<p align="center">
+  <img src="capturas/movil-taller.png" width="300" alt="Mapa 3D en el teléfono con la ficha de un vehículo">
+  &nbsp;&nbsp;
+  <img src="capturas/movil-panel.png" width="300" alt="Panel del back-office en el teléfono">
+</p>
 
 ## Cómo usarla
 
@@ -54,6 +74,7 @@ Después abre http://localhost:8000 en el navegador. Hace falta conexión a inte
 | --- | --- |
 | `index.html` | Toda la aplicación: estilos, datos, back-office y mapa 3D. |
 | `apple-touch-icon.png` | Icono para la pantalla de inicio del teléfono. |
+| `capturas/` | Capturas de pantalla de este README. |
 | `CLAUDE.md` | Notas técnicas sobre la arquitectura y cómo modificar el código. |
 | `requerimiento.txt` | Requisitos del proyecto. |
 | `.backup/i18n-tools/` | Scripts que se usaron una vez para añadir las traducciones. |
