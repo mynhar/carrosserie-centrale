@@ -1,9 +1,13 @@
+Aplicacion Web, software para administrar.
+Taller mecanico automotriz.
+Taller de enderezado y pintura de vehículos.
+Lleva el control de los carros que entran, y en que parte del proceso estan.
+
 Empresa fabricante de carrocerías, que suele estar ubicada en el centro de una ciudad o ser la sede principal de un negocio automotriz.
 Carrosserie Centrale = Carrocería Central
 Es un, Taller de chapa y pintura = enderezado y pintura de vehículos
 
-harold-source
-mynhar-source
-hmbonilla-source
-hmbonillal-source
+Revisar el diseño y ajustarlo para que se vea bien en un celular o tablet. Sin romper el diseño original. Debe serguir viendose bien en una pantalla de computadora, o portatil.
+Piensa en móvil primero. Muchos clientes entrarán desde el teléfono, así que revisa que el visor 3D funcione bien ahí.
+
 

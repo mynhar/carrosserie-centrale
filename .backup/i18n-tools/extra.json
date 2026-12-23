@@ -1,0 +1,178 @@
+{
+"{0}/7 postes": [
+"{0}/7 bays",
+"{0}/7 puestos"
+],
+"cabine occupée": [
+"booth busy",
+"cabina ocupada"
+],
+"cabine libre": [
+"booth free",
+"cabina libre"
+],
+"le {0}": [
+"on {0}",
+"el {0}"
+],
+"pour {0}": [
+"due {0}",
+"para {0}"
+],
+" · fait": [
+" · done",
+" · hecho"
+],
+"{0} ouverte": [
+"{0} (open)",
+"{0} pendiente"
+],
+"bidon": [
+"can",
+"bidón"
+],
+"jeu": [
+"set",
+"juego"
+],
+"pce": [
+"pc",
+"ud."
+],
+"pot": [
+"tin",
+"bote"
+],
+"rouleau": [
+"roll",
+"rollo"
+],
+"cart.": [
+"cart.",
+"cart."
+],
+"RDV": [
+"Appt",
+"Cita"
+],
+"CQ": [
+"QC",
+"CC"
+],
+" (occupé)": [
+" (busy)",
+" (ocupado)"
+],
+"place {0}": [
+"space {0}",
+"plaza {0}"
+],
+"Étape : {0}": [
+"Stage: {0}",
+"Etapa: {0}"
+],
+"(retour)": [
+"(back)",
+"(retroceso)"
+],
+"BMW Série 3": [
+"BMW 3 Series",
+"BMW Serie 3"
+],
+"{0} BMW Série 3": [
+"{0} BMW 3 Series",
+"{0} BMW Serie 3"
+],
+" (entreprise)": [
+" (company)",
+" (empresa)"
+],
+"Du": [
+"From",
+"Desde"
+],
+"Au": [
+"To",
+"Hasta"
+],
+"Devis &lt; 24 h · immobilisation &lt; 5 j": [
+"Quote &lt; 24 h · off the road &lt; 5 d",
+"Presupuesto &lt; 24 h · inmovilización &lt; 5 d"
+],
+"il y a {0} j": [
+"{0} d ago",
+"hace {0} d"
+],
+"fin {0}": [
+"ready {0}",
+"listo {0}"
+],
+"MARBRE": [
+"BENCH",
+"BANCADA"
+],
+"AILE": [
+"WING",
+"ALETA"
+],
+"CAPOT": [
+"BONNET",
+"CAPÓ"
+],
+"HAYON": [
+"TAILGATE",
+"PORTÓN"
+],
+"LUNETTE": [
+"REAR SCREEN",
+"LUNETA"
+],
+"PARE-BRISE": [
+"WINDSCREEN",
+"PARABRISAS"
+],
+"PTE AV": [
+"F DOOR",
+"PTA DEL"
+],
+"PTE AR": [
+"R DOOR",
+"PTA TRAS"
+],
+"TOIT": [
+"ROOF",
+"TECHO"
+],
+"1 doigt": [
+"1 finger",
+"1 dedo"
+],
+"2 doigts": [
+"2 fingers",
+"2 dedos"
+],
+"Toucher": [
+"Tap",
+"Toca"
+],
+"sélectionner": [
+"select",
+"seleccionar"
+],
+"Rechercher": [
+"Search",
+"Buscar"
+],
+"Menu": [
+"Menu",
+"Menú"
+],
+"Afficher / masquer la liste": [
+"Show / hide the list",
+"Mostrar / ocultar la lista"
+],
+"teinte {0} {1}": [
+"colour {0} {1}",
+"color {0} {1}"
+]
+}

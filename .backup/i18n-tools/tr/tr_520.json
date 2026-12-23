@@ -1,0 +1,722 @@
+{
+"520": [
+"Create the reminder",
+"Crear el recordatorio"
+],
+"521": [
+"Google review after handover",
+"Reseña de Google tras la entrega"
+],
+"522": [
+"{0} · handed over {1}",
+"{0} · entregado {1}"
+],
+"523": [
+"Request a review",
+"Pedir una reseña"
+],
+"524": [
+"requested {0}",
+"solicitada {0}"
+],
+"525": [
+"Hello {0}, the roadworthiness test for your {1} ({2}) is due on {3}. We can prepare it and present the vehicle for you. Reply YES to book an appointment. Carrosserie Centrale",
+"Hola {0}, la inspección técnica de su {1} ({2}) vence el {3}. Podemos prepararla y presentar el vehículo por usted. Responda SÍ para pedir cita. Carrosserie Centrale"
+],
+"526": [
+"Hello {0}, we would like to carry out the agreed touch-up on your {1} under warranty. When can you leave the vehicle with us (½ day)? Carrosserie Centrale",
+"Hola {0}, le proponemos realizar en garantía el retoque acordado en su {1}. ¿Cuándo puede dejarnos el vehículo (½ jornada)? Carrosserie Centrale"
+],
+"527": [
+"Hello {0}, winter is coming: your tyres are ready in our tyre hotel. Book your changeover: {1}. Carrosserie Centrale",
+"Hola {0}, se acerca el invierno: sus neumáticos le esperan en nuestro guardamuebles de neumáticos. Reserve el cambio: {1}. Carrosserie Centrale"
+],
+"528": [
+"Hello {0}, a quick reminder from Carrosserie Centrale.",
+"Hola {0}, un breve recordatorio de Carrosserie Centrale."
+],
+"529": [
+"Reminder — {0}",
+"Recordatorio — {0}"
+],
+"530": [
+"Reminder {0}",
+"Recordatorio {0}"
+],
+"531": [
+"{0} customers including {1} companies · {2} vehicles tracked",
+"{0} clientes, de ellos {1} empresas · {2} vehículos registrados"
+],
+"532": [
+"New customer",
+"Nuevo cliente"
+],
+"533": [
+"Name, town, phone…",
+"Nombre, localidad, teléfono…"
+],
+"534": [
+"Fleet size",
+"Parque"
+],
+"535": [
+"Open RO",
+"OR abiertas"
+],
+"536": [
+"Discount",
+"Descuento"
+],
+"537": [
+"Plate, make, VIN, keeper…",
+"Matrícula, marca, VIN, titular…"
+],
+"538": [
+"Order — {0}",
+"Pedir — {0}"
+],
+"539": [
+"Supplier reminder — {0}",
+"Recordatorio al proveedor — {0}"
+],
+"540": [
+"Order {0} — late delivery",
+"Pedido {0} — entrega con retraso"
+],
+"541": [
+"Hello,\n\nOur order {0} of {1} ({2}) was announced for {3}{4}.\n\n{5}Could you confirm a new delivery date or an alternative (equivalent part / other depot)?\n\nThank you in advance,\nDamien Crettenand — Stores\nCarrosserie Centrale SA · {6}",
+"Buenos días:\n\nNuestro pedido {0} del {1} ({2}) estaba anunciado para el {3}{4}.\n\n{5}¿Pueden confirmarnos una nueva fecha de entrega o una alternativa (pieza equivalente / otro almacén)?\n\nGracias de antemano,\nDamien Crettenand — Almacén\nCarrosserie Centrale SA · {6}"
+],
+"542": [
+"Vehicle {0} ({1}) is immobilised while waiting for these parts.",
+"El vehículo {0} ({1}) está inmovilizado a la espera de estas piezas."
+],
+"543": [
+"{0}Chased on {1}",
+"{0}Reclamado el {1}"
+],
+"544": [
+"Supplier",
+"Proveedor"
+],
+"545": [
+"Linked RO",
+"OR vinculada"
+],
+"546": [
+"Expected delivery",
+"Entrega prevista"
+],
+"547": [
+"Stock item",
+"Artículo de stock"
+],
+"548": [
+"Unit price",
+"Precio unit."
+],
+"549": [
+"Line",
+"Línea"
+],
+"550": [
+"Remark",
+"Observación"
+],
+"551": [
+"Draft",
+"Borrador"
+],
+"552": [
+"Send the order",
+"Enviar el pedido"
+],
+"553": [
+"Order {0}",
+"Pedido {0}"
+],
+"554": [
+"{0} · placed on {1}",
+"{0} · realizado el {1}"
+],
+"555": [
+"Stock replenishment",
+"Reposición de stock"
+],
+"556": [
+"Received",
+"Recibido"
+],
+"557": [
+"Lines",
+"Líneas"
+],
+"558": [
+"stock",
+"stock"
+],
+"559": [
+"Send to supplier",
+"Enviar al proveedor"
+],
+"560": [
+"Report a delay",
+"Notificar un retraso"
+],
+"561": [
+"Receive",
+"Recepcionar"
+],
+"562": [
+"{0} items tracked · {1} orders in progress · {2} late",
+"{0} referencias controladas · {1} pedidos en curso · {2} con retraso"
+],
+"563": [
+"Order missing items",
+"Pedir lo que falta"
+],
+"564": [
+"{0} items",
+"{0} referencias"
+],
+"565": [
+"{0} out of stock",
+"{0} agotadas"
+],
+"566": [
+"Reference, description, location…",
+"Referencia, descripción, ubicación…"
+],
+"567": [
+"min. {0}",
+"mín. {0}"
+],
+"568": [
+"Issue",
+"Salida"
+],
+"569": [
+"Order",
+"Pedir"
+],
+"570": [
+"Average lead time",
+"Plazo medio"
+],
+"571": [
+"same day",
+"mismo día"
+],
+"572": [
+"Orders",
+"Pedidos"
+],
+"573": [
+"{0} · {1} in progress",
+"{0} · {1} en curso"
+],
+"574": [
+"Late deliveries: {0} — the vehicles concerned remain immobilised. Chase the supplier or look for an alternative.",
+"{0} entrega{1} con retraso: los vehículos afectados siguen inmovilizados. Reclame al proveedor o busque una alternativa."
+],
+"575": [
+"No late deliveries.",
+"Ninguna entrega con retraso."
+],
+"576": [
+"received {0}",
+"recibido {0}"
+],
+"577": [
+"{0} item(s) below minimum stock, split into {2} order(s) (drafts to approve):",
+"{0} referencia(s) por debajo del stock mínimo, repartidas en {2} pedido(s) (borradores por validar):"
+],
+"578": [
+"{0} order(s) to approve",
+"{0} pedido(s) por validar"
+],
+"579": [
+"Formula {0}",
+"Fórmula {0}"
+],
+"580": [
+"Colour {0} applied ({1} L)",
+"Color {0} aplicado ({1} L)"
+],
+"581": [
+"{0} · waterborne basecoat stock −{1} L",
+"{0} · stock de base agua −{1} L"
+],
+"582": [
+"Booth {0} · {1} vehicle(s) queued · {3} formulas to prepare",
+"Cabina {0} · {1} vehículo(s) en cola · {3} fórmulas por preparar"
+],
+"583": [
+"in use — {0}",
+"ocupada — {0}"
+],
+"584": [
+"Formula",
+"Fórmula"
+],
+"585": [
+"BOOTH 01",
+"CABINA 01"
+],
+"586": [
+"No vehicle",
+"Ningún vehículo"
+],
+"587": [
+"Ready for the next cycle",
+"Lista para el siguiente ciclo"
+],
+"588": [
+"Baking 60 °C",
+"Secado 60 °C"
+],
+"589": [
+"Application",
+"Aplicación"
+],
+"590": [
+"Take out → reassembly",
+"Sacar → remontaje"
+],
+"591": [
+"Booth schedule",
+"Planificación de cabina"
+],
+"592": [
+"· next 3 working days",
+"· próximos 3 días laborables"
+],
+"593": [
+"Workshop planning →",
+"Planificación del taller →"
+],
+"594": [
+"Day",
+"Día"
+],
+"595": [
+"{0} cycle{1}",
+"{0} ciclo{1}"
+],
+"596": [
+"{0} formulas applied",
+"{0} fórmulas aplicadas"
+],
+"597": [
+"actual cost {0}",
+"coste real {0}"
+],
+"598": [
+"{0} · colour <b>{1}</b> {2} · {3} paint · {4}",
+"{0} · color <b>{1}</b> {2} · {3} pintura · {4}"
+],
+"599": [
+"waiting for booth",
+"esperando cabina"
+],
+"600": [
+"Send to booth",
+"Enviar a cabina"
+],
+"601": [
+"Applied",
+"Aplicada"
+],
+"602": [
+"Paint hours",
+"Horas de pintura"
+],
+"603": [
+"Materials invoiced",
+"Materiales facturados"
+],
+"604": [
+"Material cost",
+"Coste de materiales"
+],
+"605": [
+"Margin",
+"Margen"
+],
+"606": [
+"Materials invoiced = paint hours × {0} CHF/h (configurable).",
+"Materiales facturados = horas de pintura × {0} CHF/h (configurable)."
+],
+"607": [
+"Product",
+"Producto"
+],
+"608": [
+"Loc.",
+"Ubic."
+],
+"609": [
+"Stock",
+"Stock"
+],
+"610": [
+"Cost",
+"Coste"
+],
+"611": [
+"/ min {0}",
+"/ mín. {0}"
+],
+"612": [
+"Vehicle loan agreement",
+"Contrato de préstamo de vehículo"
+],
+"613": [
+"· linked to {0}",
+"· vinculado a {0}"
+],
+"614": [
+"Borrower",
+"Prestatario"
+],
+"615": [
+"Period",
+"Periodo"
+],
+"616": [
+"Departure",
+"Salida"
+],
+"617": [
+"Return",
+"Devolución"
+],
+"618": [
+"from {0}<br>to {1}",
+"del {0}<br>al {1}"
+],
+"619": [
+"{0}<br>fuel {1}",
+"{0}<br>combustible {1}"
+],
+"620": [
+"The vehicle is provided free of charge for the duration of the repairs. The borrower undertakes to return it in the condition and with the fuel level recorded at departure. Fines, tolls and damage caused during the loan are the borrower’s responsibility (fleet insurance excess: CHF 1’000). Mileage included: 100 km/day, beyond that CHF 0.40/km. Non-smoking vehicle. Condition at departure: {0}.",
+"El vehículo se cede gratuitamente durante las reparaciones. El prestatario se compromete a devolverlo en el estado y con el nivel de combustible registrados a la salida. Las multas, peajes y daños causados durante el préstamo corren de su cuenta (franquicia del seguro de flota: CHF 1’000). Kilometraje incluido: 100 km/día; a partir de ahí, CHF 0.40/km. Vehículo de no fumadores. Estado a la salida: {0}."
+],
+"621": [
+"The borrower",
+"El prestatario"
+],
+"622": [
+"Loan agreement — {0}",
+"Contrato de préstamo — {0}"
+],
+"623": [
+"Loan agreement {0}",
+"Contrato de préstamo {0}"
+],
+"624": [
+"Loan-{0}.html",
+"Prestamo-{0}.html"
+],
+"625": [
+"Return — {0}",
+"Devolución — {0}"
+],
+"626": [
+"Departure: {0} km · fuel {1}/8 · lent to {2} since {3}.",
+"Salida: {0} km · combustible {1}/8 · prestado a {2} desde el {3}."
+],
+"627": [
+"{0} available out of {1} · {2} booking{3} · utilisation rate {4} %",
+"{0} disponibles de {1} · {2} reserva{3} · tasa de uso {4} %"
+],
+"628": [
+"New loan",
+"Nuevo préstamo"
+],
+"629": [
+"{0} · {1} km · service {2}",
+"{0} · {1} km · revisión {2}"
+],
+"630": [
+"until {0}{1}",
+"hasta el {0}{1}"
+],
+"631": [
+"Booked for <b>{0}</b> from {1}",
+"Reservado para <b>{0}</b> desde el {1}"
+],
+"632": [
+"Loan schedule",
+"Planificación de préstamos"
+],
+"633": [
+"· 14 days",
+"· 14 días"
+],
+"634": [
+"In progress",
+"En curso"
+],
+"635": [
+"Booked",
+"Reservado"
+],
+"636": [
+"Late return",
+"Devolución con retraso"
+],
+"637": [
+"Returned",
+"Devuelto"
+],
+"638": [
+"Loan agreements",
+"Contratos de préstamo"
+],
+"639": [
+"Hand over",
+"Entregar"
+],
+"640": [
+"Deposit on work — {0}",
+"Anticipo sobre trabajos — {0}"
+],
+"641": [
+"Labour {0} — {1} h × {2}",
+"Mano de obra {0} — {1} h × {2}"
+],
+"642": [
+"Paint — {0} h × {1} + materials",
+"Pintura — {0} h × {1} + materiales"
+],
+"643": [
+"Spare parts (as per quote)",
+"Piezas de recambio (según presupuesto)"
+],
+"644": [
+"Total work incl. VAT (VAT {0} incl.)",
+"Total de los trabajos IVA incl. (IVA {0} incl.)"
+],
+"645": [
+"./. Excess payable by the policyholder",
+"./. Franquicia a cargo del asegurado/a"
+],
+"646": [
+"./. Work outside the claim (payable by the customer)",
+"./. Trabajos fuera del siniestro (a cargo del cliente)"
+],
+"647": [
+"./. Share covered by {0} (assignment of claim)",
+"./. Parte cubierta por {0} (cesión de crédito)"
+],
+"648": [
+"./. Deposit(s) paid",
+"./. Anticipo(s) abonado(s)"
+],
+"649": [
+"Invoice {0}",
+"Factura {0}"
+],
+"650": [
+"Deposit",
+"Anticipo"
+],
+"651": [
+"{0}{1}{2}dated {3} · payable by {4}",
+"{0}{1}{2}del {3} · pagadero hasta el {4}"
+],
+"652": [
+"Claim {0} · policyholder {1} ·",
+"Siniestro {0} · asegurado/a {1} ·"
+],
+"653": [
+"Amount excl. VAT",
+"Importe sin IVA"
+],
+"654": [
+"Amount due",
+"Importe adeudado"
+],
+"655": [
+"Already paid",
+"Ya pagado"
+],
+"656": [
+"Balance",
+"Saldo"
+],
+"657": [
+"Terms: {0} · IBAN {1} — {2} · VAT {3}. {4}-month warranty on the work.",
+"Condiciones: {0} · IBAN {1} — {2} · IVA {3}. Garantía de {4} meses en los trabajos."
+],
+"658": [
+"Invoice-{0}.html",
+"Factura-{0}.html"
+],
+"659": [
+"QR-bill {0}",
+"QR-factura {0}"
+],
+"660": [
+"Preview of the payment part (Swiss QR-bill format 210 × 105 mm). The QR code is a demo pattern, <b>not scannable</b>; in production it is generated according to the Swiss Payment Standards (SIX) with the QR-IBAN and the QRR reference.",
+"Vista previa de la sección de pago (formato QR-factura suizo 210 × 105 mm). El código QR es un patrón de demostración, <b>no escaneable</b>; en producción se genera según los Swiss Payment Standards (SIX) con el QR-IBAN y la referencia QRR."
+],
+"661": [
+"Full invoice (PDF)",
+"Factura completa (PDF)"
+],
+"662": [
+"Dear Sir or Madam,\n\nUnless we are mistaken, our invoice {0} of {1} for {2} has been overdue since {3}{4}.\n\n{5} Please settle it within 10 days. If payment has been made in the meantime, please disregard this reminder.\n\nKind regards,\nLéa Marchand — Accounts\nCarrosserie Centrale SA",
+"Estimados señores:\n\nSalvo error por nuestra parte, nuestra factura {0} del {1} por un importe de {2} está vencida desde el {3}{4}.\n\n{5} Les rogamos que procedan a su pago en un plazo de 10 días. Si el pago ya se ha realizado, no tengan en cuenta este recordatorio.\n\nAtentamente,\nLéa Marchand — Contabilidad\nCarrosserie Centrale SA"
+],
+"663": [
+"It relates to claim {0}, settled by assignment of claim.",
+"Corresponde al siniestro {0}, liquidado mediante cesión de crédito."
+],
+"664": [
+"Dear Sir or Madam,\n\nDespite our first reminder, invoice {0} ({1}) is still unpaid today, {2} days after its due date.\n\nPlease settle this amount within 10 days. A reminder fee of CHF 20.– will be charged in the event of further delay.\n\nCarrosserie Centrale SA",
+"Estimados señores:\n\nA pesar de nuestro primer recordatorio, la factura {0} ({1}) sigue impagada a día de hoy, {2} días después de su vencimiento.\n\nLes rogamos que abonen este importe en un plazo de 10 días. En caso de nuevo retraso se facturarán CHF 20.– de gastos de recordatorio.\n\nCarrosserie Centrale SA"
+],
+"665": [
+"Dear Sir or Madam,\n\nAs our reminders have had no effect, we hereby give you formal notice to settle invoice {0} for {1} within 10 days. Failing this, we will pass the file to our debt collection service and default interest of 5 % will be due (art. 104 CO).\n\nCarrosserie Centrale SA",
+"Estimados señores:\n\nAnte la falta de respuesta a nuestros recordatorios, les requerimos formalmente el pago de la factura {0} por un importe de {1} en un plazo de 10 días. En su defecto, transmitiremos el expediente a nuestro servicio de cobro y se devengarán intereses de demora del 5 % (art. 104 CO).\n\nCarrosserie Centrale SA"
+],
+"666": [
+"Recipient: <b>{0}</b> · {1} reminder(s) already sent.",
+"Destinatario: <b>{0}</b> · {1} recordatorio(s) ya enviado(s)."
+],
+"667": [
+"Record a payment — {0}",
+"Registrar un pago — {0}"
+],
+"668": [
+"{0} · balance {1}",
+"{0} · saldo {1}"
+],
+"669": [
+"{0} · issued on {1}",
+"{0} · emitida el {1}"
+],
+"670": [
+"Amount incl. VAT",
+"Importe IVA incl."
+],
+"671": [
+"Paid",
+"Pagado"
+],
+"672": [
+"Due date",
+"Vencimiento"
+],
+"673": [
+"Split of case {0}",
+"Reparto del expediente {0}"
+],
+"674": [
+" (this invoice)",
+" (esta factura)"
+],
+"675": [
+"Label",
+"Concepto"
+],
+"676": [
+"QR reference",
+"Referencia QR"
+],
+"677": [
+"Excl. VAT / VAT",
+"Sin IVA / IVA"
+],
+"678": [
+"Payments received",
+"Cobros"
+],
+"679": [
+"No payment received.",
+"Ningún pago recibido."
+],
+"680": [
+"Reminders",
+"Recordatorios"
+],
+"681": [
+"QR-bill",
+"QR-factura"
+],
+"682": [
+"Record a payment",
+"Registrar un pago"
+],
+"683": [
+"Settled",
+"Saldada"
+],
+"684": [
+"Customer and insurance invoices (excess / assignment of claim split), deposits, payments and reminders",
+"Facturas a clientes y aseguradoras (reparto franquicia / cesión de crédito), anticipos, cobros y recordatorios"
+],
+"685": [
+"Accounting export (CSV)",
+"Exportación contable (CSV)"
+],
+"686": [
+"{0} invoice{1} to chase",
+"{0} factura{1} por reclamar"
+],
+"687": [
+"Invoice no., payer, RO…",
+"N.º de factura, pagador, OR…"
+],
+"688": [
+"Reminder 1 → 10 days → reminder 2 (fee CHF 20.–) → 10 days → formal notice. Insurers are chased first by e-mail to the claims department.",
+"Recordatorio 1 → 10 días → recordatorio 2 (gastos CHF 20.–) → 10 días → requerimiento formal. A las aseguradoras se les reclama primero por correo al departamento de siniestros."
+],
+"689": [
+"{0} invoice{1}",
+"{0} factura{1}"
+],
+"690": [
+"incl. VAT",
+"IVA incl."
+],
+"691": [
+"Approval from {0} not received ({1}).",
+"Aprobación de {0} no recibida ({1})."
+],
+"692": [
+"Assignment of claim not signed.",
+"Cesión de crédito sin firmar."
+],
+"693": [
+"Issue {0}",
+"Emitir {0}"
+],
+"694": [
+"{0} payments",
+"{0} cobros"
+],
+"695": [
+"{0} exceeds 10 h on {1}",
+"{0} supera las 10 h el {1}"
+],
+"696": [
+"Time spent on RO · efficiency = sold hours (quote) ÷ hours spent, calculated on completed RO",
+"Tiempo empleado en las OR · eficiencia = horas vendidas (presupuesto) ÷ horas empleadas, calculada sobre las OR terminadas"
+],
+"697": [
+"Payroll export (CSV)",
+"Exportación de nóminas (CSV)"
+],
+"698": [
+"above standard times",
+"por encima de los tiempos de baremo"
+],
+"699": [
+"below standard times",
+"por debajo de los tiempos de baremo"
+]
+}
