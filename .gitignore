@@ -1,0 +1,29 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code: ajustes locales de cada persona
+.claude/settings.local.json
+
+# Pruebas en el navegador (capturas y registros de Playwright)
+.playwright-mcp/
+
+# Dependencias y cachés de los scripts de .backup/i18n-tools
+node_modules/
+__pycache__/
+*.pyc
+
+# Registros
+*.log
+npm-debug.log*
+
+# Variables de entorno y secretos
+.env
+.env.*
